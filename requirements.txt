@@ -1,0 +1,24 @@
+# Multi-Horizon Transaction Anomaly Detection
+# Core dependencies
+
+# data manipulation and numerical computing
+numpy==1.26.4
+pandas==2.2.2
+
+# machine learning
+scikit-learn==1.4.2
+
+# statistical analysis
+scipy==1.13.0
+
+# visualisation
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# jupyter environment
+jupyter==1.0.0
+notebook==7.1.3
+ipykernel==6.29.4
+
+# optional: progress bars for long loops (used in rolling feature engineering)
+tqdm==4.66.4
