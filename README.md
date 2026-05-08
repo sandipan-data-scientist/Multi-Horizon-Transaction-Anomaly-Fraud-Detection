@@ -134,7 +134,7 @@ The pipeline flags over 80% of total fraudulent transaction value on the held-ou
 
 ---
 
-## CV Bullet Points
+## Project outcomes & summary
 
 - Reduced financial fraud exposure by flagging over 80% of fraudulent transaction value — by building an automated anomaly detection system that learns each customer's normal spending habits and raises alerts when behaviour deviates sharply, using Python and Scikit-Learn's Isolation Forest.
 
